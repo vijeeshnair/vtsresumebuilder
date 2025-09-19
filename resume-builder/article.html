@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Article - VTS Resume Builder</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .article-container {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .article-header {
+        margin-bottom: 2rem;
+        text-align: center;
+      }
+      .article-header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+      .article-image {
+        width: 100%;
+        height: auto;
+        border-radius: var(--radius);
+        margin-bottom: 2rem;
+        box-shadow: var(--shadow);
+      }
+      .article-content p,
+      .article-content ul {
+        margin-bottom: 1.5rem;
+        line-height: 1.7;
+        font-size: 1.1rem;
+      }
+      .article-content ul {
+        padding-left: 20px;
+      }
+      .article-content h3 {
+        font-size: 1.5rem;
+        margin-top: 2rem;
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header>
+      <div class="container nav-container">
+        <a href="/" class="logo">VTS<span>Resume Builder</span></a>
+        <nav class="nav-menu">
+          <a href="/templates.html" class="nav-link">Templates</a>
+          <a href="/examples.html" class="nav-link">Examples</a>
+          <a href="/coverletter.html" class="nav-link">Cover Letters</a>
+          <a href="/resources.html" class="nav-link">Resources</a>
+        </nav>
+        <div class="nav-auth">
+          <a href="/sign.html" class="btn btn-outline">Sign In</a>
+          <a href="/editor.html" class="btn btn-primary">Create Resume</a>
+        </div>
+        <div class="menu-btn">
+          <svg
+            class="icon-open"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg
+            class="icon-close"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container article-container">
+        <article id="article-content-area">
+          <!-- Content will be injected by JavaScript -->
+          <div class="article-header">
+            <p id="article-category" class="resource-category">Category</p>
+            <h1 id="article-title">Loading Article...</h1>
+          </div>
+          <img
+            id="article-image"
+            src="https://via.placeholder.com/800x400"
+            alt="Article image"
+            class="article-image"
+          />
+          <div id="article-body" class="article-content">
+            <p>Please wait while we load the content.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <h3>Company</h3>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Pricing</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Products</h3>
+            <ul class="footer-links">
+              <li><a href="#">Resume Builder</a></li>
+              <li><a href="#">Cover Letters</a></li>
+              <li><a href="#">Resume Templates</a></li>
+              <li><a href="#">Resume Examples</a></li>
+              <li><a href="#">CV Maker</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Resources</h3>
+            <ul class="footer-links">
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Career Advice</a></li>
+              <li><a href="#">Resume Help</a></li>
+              <li><a href="#">Cover Letter Help</a></li>
+              <li><a href="#">Interview Tips</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Support</h3>
+            <ul class="footer-links">
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">
+            © 2023 VTS Resume Builder. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
+  </body>
+</html>
